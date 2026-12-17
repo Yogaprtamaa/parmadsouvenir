@@ -23,9 +23,32 @@ class Product extends Model
      */
     public const LOW_STOCK = 5;
 
-    // CATATAN KELAS: $fillable sengaja belum diisi.
-    // Pada bagian Create, mahasiswa akan menemui MassAssignmentException
-    // lalu memperbaikinya di sini.
+    /**
+     * Kolom yang diizinkan untuk mass assignment.
+     *
+     * @var list<string>
+     */
+    protected $fillable = [
+        'name',
+        'slug',
+        'category',
+        'price',
+        'stock',
+        'description',
+        'is_featured',
+    ];
+
+    /**
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return [
+            'price' => 'integer',
+            'stock' => 'integer',
+            'is_featured' => 'boolean',
+        ];
+    }
 
     /**
      * Inisial nama produk (dipakai pada thumbnail), misalnya "Jaket Almamater" => "JA".

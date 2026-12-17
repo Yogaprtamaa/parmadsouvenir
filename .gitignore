@@ -5,9 +5,11 @@
 .env.production
 .phpactor.json
 .phpunit.result.cache
+/.claude/
 /.codex
 /.cursor/
 /.idea
+/.mcp.json
 /.nova
 /.phpunit.cache
 /.vscode

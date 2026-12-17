@@ -144,3 +144,4 @@ Pengujian memakai database SQLite dalam memori, sehingga ekstensi `pdo_sqlite` h
 - `composer install` mengambil versi terbaru Laravel 13.x yang cocok.
 - Folder `resources/css` dan `resources/js` serta `package.json` bawaan Laravel tidak dipakai pada proyek ini.
 # SouvenirParmad
+# parmadsouvenir
